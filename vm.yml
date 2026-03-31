@@ -1,0 +1,16 @@
+name: PC Virtual
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Mostrar información del sistema
+        run: |
+          echo "CPU:"
+          lscpu
+          echo "Memoria:"
+          free -h
+          echo "Sistema de archivos:"
+          df -h
